@@ -49,6 +49,7 @@ AI 負責提出策略與研究假設。交易引擎依已發布的規則處理�
 | 使用者會怎麼操作、首版做到哪裡 | [產品需求 PRD](docs/PRD.md) |
 | 誰負責決策、執行、保存與恢復 | [架構規格](docs/ARCHITECTURE.md) |
 | 30 項決策的理由、代價與適用階段 | [架構決策紀錄 ADR](docs/adr/README.md) |
+| 哪些決策值得改、要用什麼證據判斷 | [CTO 審查提案](docs/adr/CTO-REVIEW.md) · [七組補充驗收情境](docs/acceptance/CTO-SCENARIOS.md) |
 | 怎樣算完成、需要留下哪些證據 | [MVP 驗收](docs/acceptance/MVP.md) |
 | 開發順序與下一個交付點 | [開發路線圖](docs/ROADMAP.md) |
 | 舊系統有哪些情境值得保留 | [舊系統經驗](docs/lessons-learned/README.md) |
